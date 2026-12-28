@@ -25,4 +25,3 @@ dependencyResolutionManagement {
 rootProject.name = "Arona OS"
 
 include(":app")
-include(":desktopApp")
