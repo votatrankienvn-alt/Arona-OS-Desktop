@@ -1,0 +1,11 @@
+.gradle/
+build/
+**/build/
+*.onnx
+*.pth
+*.index
+*.iso
+*.img
+*.qcow2
+*.apk
+local.properties

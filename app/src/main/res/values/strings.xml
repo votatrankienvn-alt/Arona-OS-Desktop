@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">Arona OS</string>
+    <string name="schale_title">SCHALE // SHITTIM CHEST</string>
+    <string name="sensei_default_name">SENSEI</string>
+    <string name="sensei_level_label">LV.90</string>
+    <string name="pwr_label">PWR</string>
+    <string name="storage_label">MEM</string>
+    <string name="ram_label">RAM</string>
+    <string name="net_label">NET</string>
+    <string name="menu_apps_title">APPS</string>
+    <string name="menu_apps_sub">MISSION // DRAWER</string>
+    <string name="menu_squad_title">SQUAD</string>
+    <string name="menu_squad_sub">FORMATION // 4+2</string>
+    <string name="menu_momotalk_title">MomoTalk</string>
+    <string name="menu_momotalk_sub">GEMINI // CHATS</string>
+    <string name="menu_recruit_title">RECRUIT</string>
+    <string name="menu_recruit_sub">ARCHIVE // GACHA</string>
+    <string name="menu_terminal_title">SYSTEM</string>
+    <string name="menu_terminal_sub">SHITTIM // OS</string>
+    <string name="search_apps_hint">Search installed apps...</string>
+    <string name="set_default_launcher">Set as Default Home Launcher</string>
+    <string name="default_launcher_active">Active Home Launcher</string>
+    <string name="cd_arona_mascot">Arona OS holographic mascot illustration</string>
+    <string name="cd_plana_mascot">Plana OS midnight mascot illustration</string>
+    <string name="cd_arona_miku_mascot">Arona and Hatsune Miku standing together on Shittim Chest stage</string>
+    <string name="cd_miku_solo_mascot">Hatsune Miku solo on Shittim Chest stage for March 9 Miku Day</string>
+    <string name="cd_sensei_badge">SCHALE Sensei crest emblem</string>
+    <string name="cd_shittim_bg">Shittim Chest command lounge background</string>
+</resources>

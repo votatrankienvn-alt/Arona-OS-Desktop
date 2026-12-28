@@ -1,0 +1,28 @@
+<resources>
+    <string name="app_name">Arona OS</string>
+    <string name="schale_title">SCHALE // SHITTIM CHEST</string>
+    <string name="sensei_default_name">THẦY</string>
+    <string name="sensei_level_label">LV.90</string>
+    <string name="pwr_label">PIN</string>
+    <string name="storage_label">BỘ NHỚ</string>
+    <string name="ram_label">RAM</string>
+    <string name="net_label">MẠNG</string>
+    <string name="menu_apps_title">ỨNG DỤNG</string>
+    <string name="menu_apps_sub">NHIỆM VỤ // KHO APP</string>
+    <string name="menu_squad_title">ĐỘI HÌNH</string>
+    <string name="menu_squad_sub">SẮP XẾP // 4+2</string>
+    <string name="menu_momotalk_title">MomoTalk</string>
+    <string name="menu_momotalk_sub">GEMINI // TRÒ CHUYỆN</string>
+    <string name="menu_recruit_title">TUYỂN MỘ</string>
+    <string name="menu_recruit_sub">LƯU TRỮ // GACHA</string>
+    <string name="menu_terminal_title">HỆ THỐNG</string>
+    <string name="menu_terminal_sub">SHITTIM // OS</string>
+    <string name="search_apps_hint">Tìm ứng dụng đã cài...</string>
+    <string name="set_default_launcher">Đặt làm Màn hình chính mặc định</string>
+    <string name="default_launcher_active">Đang làm màn hình chính</string>
+    <string name="cd_arona_mascot">Minh họa linh vật ảnh toàn ký Arona OS</string>
+    <string name="cd_plana_mascot">Minh họa linh vật ban đêm Plana OS</string>
+    <string name="cd_arona_miku_mascot">Arona và Hatsune Miku đứng cạnh nhau trên sân khấu Shittim Chest</string>
+    <string name="cd_sensei_badge">Huy hiệu SCHALE của Thầy</string>
+    <string name="cd_shittim_bg">Hình nền phòng chỉ huy Shittim Chest</string>
+</resources>

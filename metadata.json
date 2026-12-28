@@ -1,0 +1,6 @@
+{
+  "name": "Arona OS",
+  "description": "Blue Archive SCHALE Shittim Chest Android Launcher featuring Arona OS interface, live system telemetry, MomoTalk comms, and real app drawer",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
